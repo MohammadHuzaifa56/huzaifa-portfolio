@@ -16,17 +16,17 @@ import {
 } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-  applicationName: "Aarab Nishchal",
-  title: "Aarab Nishchal",
+  applicationName: "Muhammad Huzaifa",
+  title: "Muhammad Huzaifa",
   description:
-    "Aarab Nishchal is a student developer passionate about building modern web apps with Next.js, React, and open-source tools. Explore his projects, experiments, and developer portfolio.",
+    "Muhammad Huzaifa is a senior mobile app developer.",
   authors: [
     {
-      name: "Aarab Nishchal",
+      name: "Muhammad Huzaifa",
       url: "https://aarab.vercel.app",
     },
   ],
-  creator: "Aarab Nishchal",
+  creator: "Muhammad Huzaifa",
   referrer: "origin-when-cross-origin",
   keywords: keywords,
   metadataBase: new URL("https://aarab.vercel.app"),
@@ -63,17 +63,17 @@ export const metadata: Metadata = {
   manifest: "/manifest.json",
 
   openGraph: {
-    title: "Aarab Nishchal",
+    title: "Muhammad Huzaifa",
     description:
-      "Explore Aarab Nishchal’s portfolio featuring projects in React, Next.js, AI, and developer tools. Discover a world of creative web applications and open-source experiments.",
+      "Explore Muhammad Huzaifa’s portfolio featuring projects in React, Next.js, AI, and developer tools. Discover a world of creative web applications and open-source experiments.",
     url: "https://aarab.vercel.app",
-    siteName: "Aarab Nishchal",
+    siteName: "Muhammad Huzaifa",
     images: [
       {
         url: "/images/thumbnail.png",
         width: 1200,
         height: 630,
-        alt: "Aarab Nishchal Portfolio Thumbnail",
+        alt: "Muhammad Huzaifa Portfolio Thumbnail",
       },
     ],
     locale: "en_US",
@@ -82,9 +82,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Aarab Nishchal",
+    title: "Muhammad Huzaifa",
     description:
-      "Check out Aarab Nishchal’s personal portfolio and dev projects using Next.js, React, Tailwind, and modern web tech.",
+      "Check out Muhammad Huzaifa’s personal portfolio and dev projects using Next.js, React, Tailwind, and modern web tech.",
     images: ["/images/thumbnail.png"],
     creator: "@aarab_ii",
   },

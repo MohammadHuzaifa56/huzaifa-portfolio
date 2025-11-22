@@ -1,8 +1,8 @@
 export const resumeKeywords = [
   // Personal Branding
-  "Aarab Nishchal",
-  "Aarab Nishchal resume",
-  "Aarab Nishchal CV",
+  "Muhammad Huzaifa",
+  "Muhammad Huzaifa resume",
+  "Muhammad Huzaifa CV",
   "Software Developer",
   "Full Stack Developer",
   "Frontend Developer",

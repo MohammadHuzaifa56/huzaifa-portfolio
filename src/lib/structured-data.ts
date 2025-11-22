@@ -34,10 +34,10 @@ export function generateWebsiteStructuredData() {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "Aarab Nishchal - Portfolio",
+    name: "Muhammad Huzaifa - Portfolio",
     url: "https://aarab.vercel.app",
     description:
-      "Aarab Nishchal's portfolio featuring projects in React, Next.js, and modern web development",
+      "Muhammad Huzaifa's portfolio featuring projects in React, Next.js, and modern web development",
     author: {
       "@type": "Person",
       name: selfData.name,
@@ -80,9 +80,9 @@ export function generateResumeStructuredData() {
   return {
     "@context": "https://schema.org",
     "@type": "DigitalDocument",
-    name: "Aarab Nishchal Resume",
+    name: "Muhammad Huzaifa Resume",
     description:
-      "Professional resume of Aarab Nishchal - Student Developer specializing in Full-Stack Web Development",
+      "Professional resume of Muhammad Huzaifa - Student Developer specializing in Full-Stack Web Development",
     url: "https://aarab.vercel.app/resume",
     author: {
       "@type": "Person",

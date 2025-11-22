@@ -1,20 +1,20 @@
 export const keywords = [
-  "Aarab Nishchal",
+  "Muhammad Huzaifa",
   "Aarab",
   "Nishchal",
   "aarabii", // GitHub username
   "aarab.vercel.app", // Portfolio URL
   "aarab.nishchal@gmail.com", // Email for search
   "linkedin/in/aarab-nishchal", // LinkedIn profile
-  "Aarab Nishchal portfolio",
-  "Aarab Nishchal developer",
-  "Aarab Nishchal software engineer",
-  "Aarab Nishchal web developer",
-  "Aarab Nishchal AI developer",
-  "Aarab Nishchal full-stack developer",
-  "Aarab Nishchal projects",
-  "Aarab Nishchal resume",
-  "Aarab Nishchal contact",
+  "Muhammad Huzaifa portfolio",
+  "Muhammad Huzaifa developer",
+  "Muhammad Huzaifa software engineer",
+  "Muhammad Huzaifa web developer",
+  "Muhammad Huzaifa AI developer",
+  "Muhammad Huzaifa full-stack developer",
+  "Muhammad Huzaifa projects",
+  "Muhammad Huzaifa resume",
+  "Muhammad Huzaifa contact",
 
   "student developer portfolio",
   "web developer Bhubaneswar",

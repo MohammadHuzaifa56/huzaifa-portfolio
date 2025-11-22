@@ -1,4 +1,4 @@
-# 🌟 Aarab Nishchal's Portfolio
+# 🌟 Muhammad Huzaifa's Portfolio
 
 <div align="center">
 
@@ -215,7 +215,7 @@ export const selfData = {
 | Platform         | Username                                                    | Link                         |
 | ---------------- | ----------------------------------------------------------- | ---------------------------- |
 | 🐙 **GitHub**    | [@aarabii](https://github.com/aarabii)                      | `https://github.com/aarabii` |
-| 💼 **LinkedIn**  | [Aarab Nishchal](https://linkedin.com/in/aarab-nishchal)    | Professional Network         |
+| 💼 **LinkedIn**  | [Muhammad Huzaifa](https://linkedin.com/in/aarab-nishchal)    | Professional Network         |
 | 📸 **Instagram** | [@aarab.ii](https://instagram.com/aarab.ii)                 | Creative Updates             |
 | 🐦 **Twitter**   | [@aarab_ii](https://twitter.com/aarab_ii)                   | Tech Thoughts                |
 | 📧 **Email**     | [aarab.nishchal@gmail.com](mailto:aarab.nishchal@gmail.com) | Direct Contact               |
@@ -226,7 +226,7 @@ export const selfData = {
 
 <div align="center">
 
-**Built with ❤️ by [Aarab Nishchal](https://aarab.vercel.app)**
+**Built with ❤️ by [Muhammad Huzaifa](https://aarab.vercel.app)**
 
 _Student Developer | Chief Problem Solver | Solution Sorcerer_
 

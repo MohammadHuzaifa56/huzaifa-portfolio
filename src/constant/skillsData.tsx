@@ -1,45 +1,30 @@
 import React from "react";
 
 import {
-  FaCss3,
   FaGitAlt,
   FaGithub,
-  FaHtml5,
   FaJava,
-  FaLaptopCode,
-  FaMobile,
-  FaPython,
-  FaReact,
-  FaGaugeHigh,
-  FaTruckMoving,
-  FaWheelchair,
-  FaBookOpen,
-  FaCodeBranch,
-  FaRobot,
-  FaBootstrap,
-  FaSearchengin,
-  FaSquareJs,
+  FaMobileScreenButton,
+  FaCode,
+  FaDatabase,
+  FaServer,
+  FaScrewdriverWrench,
+  FaAndroid,
 } from "react-icons/fa6";
 
 import {
-  SiExpress,
+  SiKotlin,
+  SiAndroidstudio,
+  SiJetpackcompose,
   SiFirebase,
-  SiFramer,
-  SiMongodb,
-  SiMysql,
-  SiNetlify,
-  SiNextdotjs,
+  SiGradle,
+  SiSqlite,
   SiPostman,
-  SiReplit,
-  SiTailwindcss,
-  SiTypescript,
-  SiVercel,
+  SiGoogleplay,
 } from "react-icons/si";
 
-import { GiBrain } from "react-icons/gi";
 import { MdApi } from "react-icons/md";
-import { TbBrandCpp } from "react-icons/tb";
-import { GrOracle } from "react-icons/gr";
+import { TbBrandKotlin } from "react-icons/tb";
 
 interface LogoProps {
   title: string;
@@ -54,74 +39,84 @@ interface SkillsDataProps {
 
 export const skillsData: SkillsDataProps[] = [
   {
-    title: "Languages & Databases",
+    title: "Mobile Development",
     data: [
-      { title: "C/C++", logoComponent: TbBrandCpp, color: "#00599C" },
-      { title: "HTML5", logoComponent: FaHtml5, color: "#E34F26" },
-      { title: "CSS3", logoComponent: FaCss3, color: "#1572B6" },
+      { title: "Android SDK", logoComponent: FaAndroid, color: "#3DDC84" },
+      { title: "Kotlin", logoComponent: SiKotlin, color: "#7F52FF" },
+      { title: "Kotlin Multiplatform", logoComponent: TbBrandKotlin, color: "#7F52FF" },
+      { title: "Compose Multiplatform", logoComponent: SiJetpackcompose, color: "#4285F4" },
       { title: "Java", logoComponent: FaJava, color: "#007396" },
-      { title: "JavaScript", logoComponent: FaSquareJs, color: "#F7DF1E" },
-      { title: "TypeScript", logoComponent: SiTypescript, color: "#3178C6" },
-      { title: "Python", logoComponent: FaPython, color: "#3776AB" },
-      { title: "MongoDB", logoComponent: SiMongodb, color: "#47A248" },
-      { title: "MySQL", logoComponent: SiMysql, color: "#4479A1" },
-      { title: "Oracle SQL", logoComponent: GrOracle, color: "#F80000" },
+      { title: "Jetpack Compose", logoComponent: SiJetpackcompose, color: "#4285F4" },
     ],
   },
   {
-    title: "Frameworks & Libraries",
+    title: "Architecture & Patterns",
     data: [
-      { title: "Bootstrap", logoComponent: FaBootstrap, color: "#7952B3" },
-      { title: "Express.js", logoComponent: SiExpress, color: "#d4d4d8" },
-      { title: "Framer Motion", logoComponent: SiFramer, color: "#0055FF" },
-      { title: "Next.js", logoComponent: SiNextdotjs, color: "#d4d4d8" },
-      { title: "React", logoComponent: FaReact, color: "#61DAFB" },
-      { title: "Tailwind CSS", logoComponent: SiTailwindcss, color: "#06B6D4" },
+      { title: "MVVM", logoComponent: FaCode, color: "#6366F1" },
+      { title: "MVI", logoComponent: FaCode, color: "#8B5CF6" },
+      { title: "Clean Architecture", logoComponent: FaCode, color: "#EC4899" },
+      { title: "Modular Architecture", logoComponent: FaCode, color: "#F59E0B" },
+      { title: "Dependency Injection", logoComponent: FaScrewdriverWrench, color: "#10B981" },
     ],
   },
   {
-    title: "Dev Tools & Platforms",
+    title: "DI & Frameworks",
+    data: [
+      { title: "Hilt", logoComponent: FaScrewdriverWrench, color: "#3DDC84" },
+      { title: "Koin", logoComponent: FaScrewdriverWrench, color: "#FF6F00" },
+      { title: "Dagger", logoComponent: FaScrewdriverWrench, color: "#00897B" },
+    ],
+  },
+  {
+    title: "Database",
+    data: [
+      { title: "Room Database", logoComponent: FaDatabase, color: "#3DDC84" },
+      { title: "SQLDelight", logoComponent: SiSqlite, color: "#003B57" },
+      { title: "Realm", logoComponent: FaDatabase, color: "#39477F" },
+    ],
+  },
+  {
+    title: "Networking",
+    data: [
+      { title: "Retrofit", logoComponent: MdApi, color: "#48B983" },
+      { title: "Ktor", logoComponent: FaServer, color: "#087CFA" },
+      { title: "OkHttp", logoComponent: FaServer, color: "#3E8ED0" },
+      { title: "RESTful APIs", logoComponent: MdApi, color: "#61DAFB" },
+      { title: "GraphQL", logoComponent: MdApi, color: "#E10098" },
+    ],
+  },
+  {
+    title: "Testing",
+    data: [
+      { title: "JUnit", logoComponent: FaCode, color: "#25A162" },
+      { title: "Espresso", logoComponent: FaMobileScreenButton, color: "#3DDC84" },
+      { title: "Mockk", logoComponent: FaCode, color: "#7F52FF" },
+      { title: "UI Testing", logoComponent: FaMobileScreenButton, color: "#4285F4" },
+    ],
+  },
+  {
+    title: "Tools & CI/CD",
     data: [
       { title: "Git", logoComponent: FaGitAlt, color: "#F05032" },
       { title: "GitHub", logoComponent: FaGithub, color: "#d4d4d8" },
-      { title: "Netlify", logoComponent: SiNetlify, color: "#00C7B7" },
-      { title: "Postman", logoComponent: SiPostman, color: "#FF6C37" },
-      { title: "Replit", logoComponent: SiReplit, color: "#667881" },
-      { title: "Vercel", logoComponent: SiVercel, color: "#d4d4d8" },
+      { title: "GitHub Actions", logoComponent: FaGithub, color: "#2088FF" },
+      { title: "Jenkins", logoComponent: FaScrewdriverWrench, color: "#D24939" },
+      { title: "Gradle", logoComponent: SiGradle, color: "#02303A" },
       { title: "Firebase", logoComponent: SiFirebase, color: "#FFCA28" },
+      { title: "Android Studio", logoComponent: SiAndroidstudio, color: "#3DDC84" },
+      { title: "Postman", logoComponent: SiPostman, color: "#FF6C37" },
+      { title: "Google Play", logoComponent: SiGoogleplay, color: "#414141" },
     ],
   },
   {
-    title: "Concepts & Technologies",
+    title: "Modern Android",
     data: [
-      { title: "API Design", logoComponent: MdApi, color: "#5C2D91" },
-      { title: "Accessibility", logoComponent: FaWheelchair, color: "#1E88E5" },
-      { title: "BERT", logoComponent: FaBookOpen, color: "#2196F3" },
-      { title: "CI/CD", logoComponent: FaTruckMoving, color: "#0A66C2" },
-      { title: "LSTM", logoComponent: GiBrain, color: "#FF9800" },
-      { title: "Machine Learning", logoComponent: GiBrain, color: "#3F51B5" },
-      {
-        title: "Performance Optimization",
-        logoComponent: FaGaugeHigh,
-        color: "#388E3C",
-      },
-      { title: "Responsive Design", logoComponent: FaMobile, color: "#009688" },
-      {
-        title: "SEO Optimization",
-        logoComponent: FaSearchengin,
-        color: "#FF5722",
-      },
-      {
-        title: "Software Development",
-        logoComponent: FaLaptopCode,
-        color: "#607D8B",
-      },
-      { title: "Test Automation", logoComponent: FaRobot, color: "#9C27B0" },
-      {
-        title: "Version Control",
-        logoComponent: FaCodeBranch,
-        color: "#4CAF50",
-      },
+      { title: "Coroutines", logoComponent: FaCode, color: "#7F52FF" },
+      { title: "Flow", logoComponent: FaCode, color: "#087CFA" },
+      { title: "Navigation Component", logoComponent: FaMobileScreenButton, color: "#4285F4" },
+      { title: "Lifecycle", logoComponent: FaMobileScreenButton, color: "#3DDC84" },
+      { title: "ViewModel", logoComponent: FaCode, color: "#6366F1" },
+      { title: "WorkManager", logoComponent: FaScrewdriverWrench, color: "#10B981" },
     ],
   },
 ];

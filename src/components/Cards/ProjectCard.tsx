@@ -12,8 +12,9 @@ interface ProjectCardProps {
   index: number;
   title: string;
   desc: string;
-  github: string;
+  github?: string;
   demo?: string;
+  demoLabel?: string;
   tech: string[];
 }
 
@@ -23,6 +24,7 @@ export const ProjectCard: FC<ProjectCardProps> = ({
   desc,
   github,
   demo,
+  demoLabel,
   tech,
 }) => {
   const ref = useRef(null);
@@ -155,29 +157,31 @@ export const ProjectCard: FC<ProjectCardProps> = ({
             animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
             transition={{ duration: 0.5, delay: index * 0.1 + 0.6 }}
           >
-            <motion.div
-              className="flex-1"
-              whileHover={{ scale: 1.02 }}
-              whileTap={{ scale: 0.98 }}
-            >
-              <Button
-                variant="outline"
-                size="sm"
-                className="w-full transition-all duration-300 hover:shadow-lg font-mono text-xs"
-                style={{
-                  backgroundColor: "hsl(var(--glass-bg-light))",
-                  borderColor: "hsl(var(--glass-border))",
-                  color: "hsl(var(--foreground))",
-                  backdropFilter: "blur(8px)",
-                }}
-                asChild
+            {github && (
+              <motion.div
+                className="flex-1"
+                whileHover={{ scale: 1.02 }}
+                whileTap={{ scale: 0.98 }}
               >
-                <a href={github} target="_blank" rel="noopener noreferrer">
-                  <FaGithub className="w-4 h-4 mr-2" />
-                  Code
-                </a>
-              </Button>
-            </motion.div>
+                <Button
+                  variant="outline"
+                  size="sm"
+                  className="w-full transition-all duration-300 hover:shadow-lg font-mono text-xs"
+                  style={{
+                    backgroundColor: "hsl(var(--glass-bg-light))",
+                    borderColor: "hsl(var(--glass-border))",
+                    color: "hsl(var(--foreground))",
+                    backdropFilter: "blur(8px)",
+                  }}
+                  asChild
+                >
+                  <a href={github} target="_blank" rel="noopener noreferrer">
+                    <FaGithub className="w-4 h-4 mr-2" />
+                    Code
+                  </a>
+                </Button>
+              </motion.div>
+            )}
             {demo && (
               <motion.div
                 className="flex-1"
@@ -191,7 +195,7 @@ export const ProjectCard: FC<ProjectCardProps> = ({
                 >
                   <Link href={demo} target="_blank" rel="noopener noreferrer">
                     <FiExternalLink className="w-4 h-4 mr-2" />
-                    Demo
+                    {demoLabel || "Demo"}
                   </Link>
                 </Button>
               </motion.div>

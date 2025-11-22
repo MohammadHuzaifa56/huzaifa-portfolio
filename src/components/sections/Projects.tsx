@@ -91,6 +91,7 @@ export const Projects = () => {
               desc={proj.description}
               github={proj.github_link}
               demo={proj.demo}
+              demoLabel={proj.demo_label}
               tech={proj.tech}
             />
           ))}

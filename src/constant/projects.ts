@@ -1,41 +1,49 @@
 export const projectsData = [
   {
-    name: "AN",
+    name: "Instazoo - Kotlin Multiplatform Social Media App",
     description:
-      "A personal portfolio built with a focus on performance, SEO, and analytics. Includes structured metadata, full integration with modern analytics tools, and scores 91+ in real-world performance tests.",
-    github_link: "https://github.com/aarabii/an",
-    demo: "https://aarab.vercel.app/",
-    tech: ["Framer Motion", "EmailJS", "Vercel Analytics"],
+      "An open source social media application built with Kotlin Multiplatform supporting Android, iOS and Desktop. Features modern architecture with Compose Multiplatform, SQLDelight for database, and Ktor for networking.",
+    github_link: "https://github.com/MohammadHuzaifa56/Instazoo",
+    tech: ["Kotlin Multiplatform", "Compose Multiplatform", "SQLDelight", "Ktor", "Koin DI"],
   },
   {
-    name: "Orphia",
+    name: "Dil Ka Rishta - Matrimonial App",
     description:
-      "An AI-powered music generator that turns text prompts into original soundtracks. Designed for musicians and content creators, it features a clean, modern UI and customizable music generation workflows.",
-    github_link: "https://github.com/aarabii/Orphia-AI-Music-Generator",
-    demo: "https://orphia.vercel.app/",
-    tech: ["Hugging Face", "Clerk", "API Integration"],
+      "Pakistan's first matrimonial app with 100% verified profiles and advanced matching algorithms. Launched internationally across 176 countries with 5 million+ downloads. Led UI modernization with Jetpack Compose.",
+    demo: "https://play.google.com/store/apps/details?id=com.dil.ka.rishta",
+    demo_label: "Play Store",
+    tech: ["Kotlin", "Jetpack Compose", "Clean Architecture", "MVVM", "Firebase"],
   },
   {
-    name: "Ideascribe",
+    name: "Quick Eats - Food & Groceries Delivery",
     description:
-      "A collaborative workspace that supports real-time editing, authentication, file uploads, and autosaving — all built to boost creativity and productivity in team environments.",
-    github_link: "https://github.com/aarabii/ideascribe",
-    demo: "https://ideascribe.vercel.app/",
-    tech: ["Convex", "Clerk", "Edgestore"],
+      "Full-featured delivery application with real-time tracking, payment integration, and restaurant management. Built using modern Android development practices with Jetpack Compose and Firebase.",
+    demo: "https://play.google.com/store/apps/details?id=com.quickeats.user",
+    demo_label: "Play Store",
+    tech: ["Kotlin", "Jetpack Compose", "Firebase", "Google Maps", "Hilt"],
   },
   {
-    name: "CppTestGenAI",
+    name: "Bboxx Sales Agent App",
     description:
-      "A smart test case generator for C++ projects, powered by LLMs. It analyzes source and header files, creates comprehensive test scenarios, and reduces manual testing time by up to 80%.",
-    github_link: "https://github.com/aarabii/CppTestGenAI",
-    tech: ["Ollama", "Caching", "Test Pipeline"],
+      "Enterprise application allowing agents to manage their portfolio, customers and sales orders across multiple countries. Features offline-first architecture with Room database and WorkManager.",
+    demo: "https://play.google.com/store/apps/details?id=uk.co.bboxx.salesagent",
+    demo_label: "Play Store",
+    tech: ["Kotlin", "Jetpack Compose", "Room", "WorkManager", "Clean Architecture"],
   },
   {
-    name: "CraftoGram",
+    name: "Bykea - Multi-Service Platform",
     description:
-      "An AI-driven tool for generating Instagram bios and content. Features dynamic prompt handling and real-time streaming output to help creators craft engaging profiles effortlessly.",
-    github_link: "https://github.com/aarabii/crafto",
-    demo: "https://craftogram.vercel.app/",
-    tech: ["Groq", "Vercel AI SDK", "Zod"],
+      "Comprehensive multi-service platform providing transportation, delivery, and payment services for 2M+ active users. Implemented KYC verification reducing fraudulent activities by 40%.",
+    demo: "https://play.google.com/store/apps/details?id=com.bykea.pk",
+    demo_label: "Play Store",
+    tech: ["Kotlin", "MVVM", "Retrofit", "Hilt", "Firebase"],
+  },
+  {
+    name: "Cuverd - Prescription Savings",
+    description:
+      "Prescription savings app finding best prices based on insurance coverage. Features custom gauge visualization using Canvas API for real-time data display with modular architecture.",
+    demo: "https://apkpure.com/cuverd-save-more-on-rx-copays/com.cuverd.app",
+    demo_label: "APKPure",
+    tech: ["Kotlin", "MVVM", "Clean Architecture", "Canvas API", "Retrofit"],
   },
 ];
