@@ -9,7 +9,7 @@ import { IoLocationOutline, IoMailOutline } from "react-icons/io5";
 
 import { selfData } from "@/constant";
 import { nasalization } from "@/app/fonts";
-import { ContactFormCard, ContactSocials } from "@/components/Cards";
+import { ContactSocials } from "@/components/Cards";
 
 export const Contact = () => {
   const ref = useRef(null);
@@ -38,21 +38,18 @@ export const Contact = () => {
           </motion.h2>
         </motion.div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
-          {/* Contact Form */}
-          <ContactFormCard />
-
+        <div className="max-w-2xl mx-auto">
           {/* Contact Information */}
           <div className="space-y-8">
             {/* Contact List */}
             <motion.div
-              initial={{ opacity: 0, x: 40 }}
-              whileInView={{ opacity: 1, x: 0 }}
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.2 }}
               className="space-y-4"
             >
               <h3
-                className="text-xl md:text-2xl font-semibold mb-6 font-mono"
+                className="text-xl md:text-2xl font-semibold mb-6 font-mono text-center"
                 style={{ color: "hsl(var(--foreground))" }}
               >
                 Get In Touch
@@ -62,17 +59,19 @@ export const Contact = () => {
 
             {/* Social Links */}
             <motion.div
-              initial={{ opacity: 0, x: 40 }}
-              whileInView={{ opacity: 1, x: 0 }}
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.4 }}
             >
               <h3
-                className="text-xl md:text-2xl font-semibold mb-6 font-mono"
+                className="text-xl md:text-2xl font-semibold mb-6 font-mono text-center"
                 style={{ color: "hsl(var(--foreground))" }}
               >
                 Socials . . .
               </h3>
-              <ContactSocials />
+              <div className="flex justify-center">
+                <ContactSocials />
+              </div>
             </motion.div>
           </div>
         </div>
